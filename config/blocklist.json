@@ -1,5 +1,5 @@
 {
- "version": 14,
+ "version": 15,
  "blockedTitles": [
   "love hina",
   "to love-ru",
@@ -14288,5 +14288,8 @@
   "sexy anime",
   "hot anime"
  ],
- "posterTokens": []
+ "posterTokens": [],
+ "allowedTitles": [
+  "the boys"
+ ]
 }
