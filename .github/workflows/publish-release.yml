@@ -12,9 +12,10 @@ jobs:
           curl -sL -A "Mozilla/5.0" -o unictoos-v2.0.apk "https://expo.dev/artifacts/eas/uz4y5FjCgnICZuIBda7LvmRs9zKnilYtlkFwQb4AyzU.apk"
           ls -l unictoos-v2.0.apk
           echo "e999511265cb2c7d97c68ca0c157cd5b17443944b6f30eb72d1d100268e6e384  unictoos-v2.0.apk" | sha256sum -c -
-      - name: Upload asset to draft release v2.2.0
+      - name: Upload asset to draft release 479938194
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release upload v2.2.0 unictoos-v2.0.apk --repo unictoai/unictoos-apk --clobber || \
-          gh api repos/unictoai/unictoos-apk/releases/479938194/assets --jq '.[].name'
+          gh api -X POST "https://uploads.github.com/repos/unictoai/unictoos-apk/releases/479938194/assets?name=unictoos-v2.0.apk" \
+            -H "Content-Type: application/vnd.android.package-archive" \
+            --input unictoos-v2.0.apk --jq '{id,name,size,digest}'
