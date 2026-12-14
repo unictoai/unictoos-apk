@@ -1,14 +1,4 @@
 {
-  "version": 2,
-  "websites": [
-    {
-      "id": "archive-org",
-      "name": "Internet Archive",
-      "url": "https://archive.org",
-      "description": "Free movies, books and music",
-      "category": "Free",
-      "enabled": true,
-      "order": 1
-    }
-  ]
+  "version": 3,
+  "websites": []
 }
