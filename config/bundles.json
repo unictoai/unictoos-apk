@@ -1,4 +1,14 @@
 {
-  "version": 1,
-  "bundles": []
+  "version": 2,
+  "bundles": [
+    {
+      "id": "public-domain-movies",
+      "name": "Public Domain Movies",
+      "description": "Free public domain movies (remote test)",
+      "enabled": true,
+      "type": "stremio",
+      "manifestUrl": "https://caching.stremio.net/publicdomainmovies.now.sh/manifest.json",
+      "defaultEnabled": true
+    }
+  ]
 }
