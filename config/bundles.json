@@ -3,7 +3,7 @@
   "bundles": [
     {
       "id": "vega-providers",
-      "name": "Vega Providers",
+      "name": "unimo",
       "description": "Vega movie and series providers",
       "enabled": true,
       "type": "vega",
