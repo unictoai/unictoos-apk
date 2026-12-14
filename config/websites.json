@@ -1,4 +1,14 @@
 {
-  "version": 3,
-  "websites": []
+  "version": 4,
+  "websites": [
+    {
+      "id": "animesalt",
+      "name": "AnimeSalt",
+      "url": "https://animesalt.cx",
+      "description": "Anime streaming website",
+      "category": "Anime",
+      "enabled": true,
+      "order": 1
+    }
+  ]
 }
