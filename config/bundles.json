@@ -1,4 +1,23 @@
 {
-  "version": 3,
-  "bundles": []
+  "version": 4,
+  "bundles": [
+    {
+      "id": "vega-providers",
+      "name": "Vega Providers",
+      "description": "Vega movie and series providers",
+      "enabled": true,
+      "type": "vega",
+      "manifestUrl": "https://raw.githubusercontent.com/Zenda-Cross/vega-providers/refs/heads/main/manifest.json",
+      "providers": [
+        {
+          "value": "movieBoxWeb",
+          "defaultEnabled": true
+        },
+        {
+          "value": "castle",
+          "defaultEnabled": true
+        }
+      ]
+    }
+  ]
 }
