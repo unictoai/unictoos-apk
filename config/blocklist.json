@@ -1,5 +1,5 @@
 {
- "version": 29,
+ "version": 30,
  "blockedTitles": [
   "love hina",
   "to love-ru",
@@ -14325,7 +14325,17 @@
   "Hanuman Ansh Dual Audio",
   "Hanuman Ansh Multi Audio",
   "Hanuman Ansh Season",
-  "Hanuman Ansh Part"
+  "Hanuman Ansh Part",
+  "X Zone",
+  "The X Zone",
+  "X Zone Hindi",
+  "X Zone Tamil",
+  "X Zone Telugu",
+  "X Zone English",
+  "X Zone Dual Audio",
+  "X Zone Multi Audio",
+  "X Zone Season",
+  "X Zone Part"
  ],
  "blockedQueries": [
   "love hina",
