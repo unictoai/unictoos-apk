@@ -1,1 +1,1 @@
-{"version":4,"flags":{"becauseRow":true,"tvmaze":true,"analytics":true,"detailedStats":true},"analyticsEndpoint":"https://unictoos-analytics.perveenakhtar5867.workers.dev/ping","cloudstream":{"locked":false,"allowedRepoHashes":[],"allowedExtensionHashes":[]}}
+{"version":5,"flags":{"becauseRow":true,"tvmaze":true,"analytics":true,"detailedStats":true},"analyticsEndpoint":"https://unictoos-analytics.perveenakhtar5867.workers.dev/ping","cloudstream":{"locked":true,"allowedRepoHashes":[],"allowedExtensionHashes":[]}}
