@@ -18,6 +18,15 @@
       "category": "Manga",
       "enabled": true,
       "order": 1
+    },
+    {
+      "id": "movies",
+      "name": "Movies",
+      "url": "https://hgtv22.cc/",
+      "description": "Movies website",
+      "category": "Movies",
+      "enabled": true,
+      "order": 1
     }
   ]
 }
