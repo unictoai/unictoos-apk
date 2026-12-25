@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "bundles": [
     {
       "id": "vega-providers",
@@ -11,8 +11,8 @@
       "providers": [
         {
           "value": "movieBoxWeb",
-          "enabled": false,
-          "locked": true,
+          "enabled": true,
+          "locked": false,
           "defaultEnabled": false
         },
         {
