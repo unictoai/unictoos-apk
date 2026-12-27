@@ -114,8 +114,10 @@ versions of the same two lists.
 
 - `unlockAllProviders: true` unlocks every listed provider; the
   `locked: true` provider above stays locked.
-- Repo `"enabled": false, "locked": false` also unlocks the whole
-  repo without auto-enabling.
+- Repo `"enabled": false` is a master kill: every listed provider off +
+  locked, beating any provider `locked: false`. Whole-repo unlock
+  without auto-enabling = `enabled: true` + `unlockAllProviders: true`
+  (or `unlockRepoHashes`).
 - Repo `"locked": true` locks the whole repo; one provider with
   `"locked": false` stays unlocked.
 - One provider alone: `"enabled": false, "locked": false` unlocks
