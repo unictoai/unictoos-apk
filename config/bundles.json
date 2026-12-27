@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "bundles": [
     {
       "id": "vega-providers",
@@ -30,7 +30,7 @@
           "value": "youtube",
           "enabled": true,
           "visible": true,
-          "locked": false
+          "locked": true
         }
       ],
       "locked": false,
