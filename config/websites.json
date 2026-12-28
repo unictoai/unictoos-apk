@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "websites": [
     {
       "id": "animesalt",
@@ -11,10 +11,10 @@
       "order": 1
     },
     {
-      "id": "mangaplus",
-      "name": "MANGA Plus",
-      "url": "https://mangaplus.shueisha.co.jp/updates",
-      "description": "Official manga updates",
+      "id": "mangagoku",
+      "name": "MangaGoku",
+      "url": "https://www.mangagoku.com",
+      "description": "Manga website",
       "category": "Manga",
       "enabled": true,
       "order": 1
