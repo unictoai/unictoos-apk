@@ -1,10 +1,10 @@
 {
-  "version": 7,
+  "version": 8,
   "websites": [
     {
       "id": "animesalt",
       "name": "AnimeSalt",
-      "url": "https://animesalt.cx",
+      "url": "https://animesalt.pw",
       "description": "Anime streaming website",
       "category": "Anime",
       "enabled": true,
