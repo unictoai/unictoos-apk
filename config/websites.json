@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "websites": [
     {
       "id": "animesalt",
@@ -8,7 +8,8 @@
       "description": "Anime streaming website",
       "category": "Anime",
       "enabled": true,
-      "order": 1
+      "order": 1,
+      "allowSubdomains": true
     },
     {
       "id": "mangagoku",
