@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "bundles": [
     {
       "id": "vega-providers",
@@ -11,28 +11,28 @@
       "providers": [
         {
           "value": "castle",
-          "enabled": true,
-          "locked": true,
           "defaultEnabled": true,
+          "enabled": true,
+          "locked": false,
           "visible": true
         },
         {
           "value": "movieBoxWeb",
-          "enabled": false,
-          "locked": true,
+          "enabled": true,
+          "locked": false,
           "defaultEnabled": false,
           "visible": true
         },
         {
           "value": "4khdhub",
-          "enabled": false,
-          "locked": true,
+          "enabled": true,
           "visible": true,
+          "locked": false,
           "order": 2
         },
         {
           "value": "youtube",
-          "enabled": false,
+          "enabled": true,
           "visible": true,
           "locked": true
         }
