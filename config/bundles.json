@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "bundles": [
     {
       "id": "vega-providers",
@@ -10,29 +10,29 @@
       "manifestUrl": "https://raw.githubusercontent.com/Zenda-Cross/vega-providers/refs/heads/main/manifest.json",
       "providers": [
         {
-          "value": "movieBoxWeb",
+          "value": "castle",
           "enabled": true,
-          "locked": false,
+          "locked": true,
+          "defaultEnabled": true,
+          "visible": true
+        },
+        {
+          "value": "movieBoxWeb",
+          "enabled": false,
+          "locked": true,
           "defaultEnabled": false,
           "visible": true
         },
         {
-          "value": "castle",
-          "defaultEnabled": true,
-          "enabled": true,
-          "locked": false,
-          "visible": true
-        },
-        {
           "value": "4khdhub",
-          "enabled": true,
+          "enabled": false,
+          "locked": true,
           "visible": true,
-          "locked": false,
           "order": 2
         },
         {
           "value": "youtube",
-          "enabled": true,
+          "enabled": false,
           "visible": true,
           "locked": true
         }
