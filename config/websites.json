@@ -1,10 +1,10 @@
 {
-  "version": 10,
+  "version": 11,
   "websites": [
     {
       "id": "animesalt",
       "name": "AnimeSalt",
-      "url": "https://watchanimeworld.one/",
+      "url": "https://animesalt.pw/",
       "description": "Anime streaming website",
       "category": "Anime",
       "enabled": true,
