@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "enabled": true,
+  "endpoint": "https://unictoos-analytics.perveenakhtar5867.workers.dev/ping"
+}

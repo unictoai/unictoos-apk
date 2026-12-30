@@ -41,3 +41,16 @@ Notes:
   or the offer is refused silently.
 - Declining the prompt is remembered for that exact offer; changing the
   URL or provider value prompts again. The Addons card remains either way.
+
+## Separate Lite configs (2026-12-31)
+
+Lite reads its own files, never main app configs. Bump each file's
+`version` on every edit:
+
+- `lite.json` — core: one provider (`providerMatch`) + `addonOffer`
+- `lite-note.json` — owner note (`id` must increase to show again)
+- `lite-blocklist.json` — adult blocker titles; `allowedTitles` win
+- `lite-forceupdate.json` — kill switch (`minVersionCode`, `updateUrl`)
+- `lite-adconfig.json` — ad timing/banners (remote-controlled)
+- `lite-analytics.json` — analytics on/off + endpoint (aggregates only)
+- `lite-home.json` — Home `maxRows` (1–10, besides Continue Watching)

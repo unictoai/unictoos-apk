@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "providerMatch": "castle",
   "providerEnabled": true,
   "minVersionCode": 0,
