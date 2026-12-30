@@ -51,6 +51,7 @@ Lite reads its own files, never main app configs. Bump each file's
 - `lite-note.json` — owner note (`id` must increase to show again)
 - `lite-blocklist.json` — adult blocker titles; `allowedTitles` win
 - `lite-forceupdate.json` — kill switch (`minVersionCode`, `updateUrl`)
-- `lite-adconfig.json` — ad timing/banners (remote-controlled)
+- `lite-adconfig.json` — ad timing/banners (remote-controlled);
+  `bannerScreens` = Search/Library/Addons/Downloads/Details only, **never Home**
 - `lite-analytics.json` — analytics on/off + endpoint (aggregates only)
 - `lite-home.json` — Home `maxRows` (1–10, besides Continue Watching)
