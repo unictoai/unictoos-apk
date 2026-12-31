@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "bundles": [
     {
       "id": "vega-providers",
@@ -11,9 +11,9 @@
       "providers": [
         {
           "value": "castle",
-          "defaultEnabled": true,
-          "enabled": true,
-          "locked": false,
+          "defaultEnabled": false,
+          "enabled": false,
+          "locked": true,
           "visible": true
         },
         {
