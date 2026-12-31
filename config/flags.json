@@ -1,24 +1,10 @@
 {
   "analyticsEndpoint": "https://unictoos-analytics.perveenakhtar5867.workers.dev/ping",
   "cloudstream": {
+    "locked": false,
     "allowedExtensionHashes": [],
     "allowedRepoHashes": [],
-    "locked": false,
-    "repos": [
-      {
-        "repoHash": "6d6aa15def5f63fa3ba9f6432561479bf8c8c038e223d60bbf3c211a4ca019b8",
-        "enabled": true,
-        "locked": true,
-        "unlockAllProviders": false,
-        "providers": [
-          {
-            "extensionHash": "b26e4450f0ee08e16a9f41e8501e2a1e064ec72c93987d9ddfc0a39e381c0c00",
-            "enabled": true,
-            "locked": true
-          }
-        ]
-      }
-    ]
+    "repos": []
   },
   "flags": {
     "analytics": true,
@@ -28,5 +14,5 @@
     "tvmaze": true
   },
   "mascotChoice": 2,
-  "version": 13
+  "version": 14
 }
