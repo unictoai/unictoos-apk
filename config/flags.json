@@ -1,7 +1,7 @@
 {
   "analyticsEndpoint": "https://unictoos-analytics.perveenakhtar5867.workers.dev/ping",
   "cloudstream": {
-    "locked": true,
+    "locked": false,
     "allowedExtensionHashes": [],
     "allowedRepoHashes": [],
     "repos": []
@@ -14,5 +14,5 @@
     "tvmaze": true
   },
   "mascotChoice": 2,
-  "version": 15
+  "version": 16
 }
