@@ -1,10 +1,31 @@
 {
   "analyticsEndpoint": "https://unictoos-analytics.perveenakhtar5867.workers.dev/ping",
   "cloudstream": {
-    "locked": false,
+    "locked": true,
     "allowedExtensionHashes": [],
     "allowedRepoHashes": [],
-    "repos": []
+    "repos": [
+      {
+        "repoHash": "6d6aa15def5f63fa3ba9f6432561479bf8c8c038e223d60bbf3c211a4ca019b8",
+        "enabled": true,
+        "locked": true,
+        "visible": true,
+        "providers": [
+          {
+            "extensionHash": "e25a5e163bbb3e07410bb193020c12f24821a68ea3b81d887ec6b998fb9519ae",
+            "enabled": true,
+            "locked": true,
+            "visible": true,
+            "autoInstall": {
+              "repoUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/repo.json",
+              "pluginUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
+              "internalName": "MovieBoxProvider",
+              "name": "MovieBoxProvider"
+            }
+          }
+        ]
+      }
+    ]
   },
   "flags": {
     "analytics": true,
@@ -14,5 +35,5 @@
     "tvmaze": true
   },
   "mascotChoice": 2,
-  "version": 16
+  "version": 17
 }
