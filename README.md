@@ -42,4 +42,4 @@ Want to build a content addon for unictoos? Read the **[Addon Developer Guide](A
 
 ## License
 
-© 2026 unictoai. All rights reserved. The APK may be installed for personal, non-commercial use. The source code is proprietary and not published.
+© 2026-2027 unictoai. All rights reserved. The APK may be installed for personal, non-commercial use. The source code is proprietary and not published.
