@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "bundles": [
     {
       "id": "vega-providers",
@@ -35,6 +35,12 @@
           "enabled": true,
           "visible": true,
           "locked": false
+        },
+        {
+          "value": "hdplay4u",
+          "enabled": true,
+          "locked": false,
+          "visible": true
         }
       ],
       "locked": true,
