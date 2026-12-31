@@ -19,13 +19,9 @@ This repository hosts **official unictoos APK downloads only**. It contains no s
 2. Open it and allow "Install unknown apps" for your browser if asked.
 3. Install and open unictoos.
 
-## Add providers
+## Content sources
 
-Open unictoos → **Providers** → **+** → paste this link → **Install**:
-
-```
-https://raw.githubusercontent.com/Zenda-Cross/vega-providers/refs/heads/main/manifest.json
-```
+unictoos ships with no bundled content providers. Users may add only lawful sources they have the right to use, through the app's own add-source flow. unictoos does not host, supply, or recommend third-party provider catalogs.
 
 ## Verify your download
 
