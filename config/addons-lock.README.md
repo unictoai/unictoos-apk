@@ -74,7 +74,7 @@ Single-addon bundles: `"unlockAllProviders": true` with
 
 ## CloudStream — `config/flags.json`, `cloudstream` block
 
-Hashes only, never URLs.
+Hashes identify repos/providers. The one exception is `autoInstall` (below), which carries the exact repo/plugin URLs so the app can offer that one provider; the plugin file hash is verified before install, and install happens only after the user taps Enable.
 
 ### Whole lane
 
@@ -137,3 +137,13 @@ versions of the same two lists.
 - Unlocking never auto-enables by itself. Only `enabled: true`
   (or an `allowed…Hashes` list) turns a provider on from remote.
 - Kids/guest can never change addons, locked or unlocked.
+
+
+### autoInstall — one approved provider, one Enable tap
+
+A provider entry may carry `autoInstall: { repoUrl, pluginUrl, internalName, name }`.
+The app shows a consent popup naming the provider; only the user's Enable
+tap downloads it, after verifying repo hash, internal name, plugin URL and
+file hash match exactly. Kids/guest never see the popup. Removing the
+offer or setting the provider `enabled: false` (with a version bump)
+withdraws it.

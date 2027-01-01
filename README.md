@@ -29,7 +29,7 @@ Each release lists the APK's SHA-256 checksum. Only install APKs from this page 
 
 ## Addon Store
 
-Browse 200+ verified addons for unictoos — every listing is hand-checked: HTTPS, valid manifest, no adult content.
+Browse verified addons for unictoos — every listing is hand-checked: HTTPS, valid manifest, no adult content.
 Visit the store: **https://unictoai.github.io/unictoos-apk/**
 
 ## For developers

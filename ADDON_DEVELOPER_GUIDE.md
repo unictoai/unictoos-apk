@@ -30,10 +30,8 @@ You can also install community Stremio addons directly — unictoos speaks the o
 Before building, install a working addon so you see the end result:
 
 1. Open unictoos → Settings → Add provider.
-2. Paste `https://raw.githubusercontent.com/unictoai/unictoos-test-provider/main/manifest.json`
-3. You should see "Public Domain Movies" with 12 classic public-domain films.
-
-That test provider is open source and is the reference implementation for everything below.
+2. Paste your own hosted `manifest.json` URL
+3. Your addon should appear in Addons and serve its catalogs.
 
 ## 4. Option A: Stremio addon
 
@@ -287,7 +285,7 @@ Each episode's `link` is passed to `getStream` as `args.link`, exactly like a mo
 
 ### 5.5 Complete working example
 
-The public-domain test provider is a full, working Vega provider with 12 real films. Read it end to end before writing your own: `https://github.com/unictoai/unictoos-test-provider`
+Write your provider following the manifest shape above and host it over HTTPS.
 
 ## 6. Installing and sharing your addon
 
