@@ -55,3 +55,24 @@ Lite reads its own files, never main app configs. Bump each file's
   `bannerScreens` = Search/Library/Addons/Downloads/Details only, **never Home**
 - `lite-analytics.json` — analytics on/off + endpoint (aggregates only)
 - `lite-home.json` — Home `maxRows` (1–10, besides Continue Watching)
+
+## Duplicated settings in `lite.json` — keep them in sync
+
+`lite.json` still carries older copies of settings that also live in the
+separate Lite files: `minVersionCode`/`updateUrl` (also
+`lite-forceupdate.json`), `note` (also `lite-note.json`), and `ad` (also
+`lite-adconfig.json`). Older Lite builds may read only `lite.json`, so the
+copies are kept deliberately — do not delete them until a shipped Lite build
+is proven on a phone to read only the separate files.
+
+Until then, **every edit to one copy must be made in the other copy too, and
+both files' `version` values bumped**, or Lite builds of different ages will
+behave differently. As of 2027-01-01 the copies are identical in value.
+
+Adult-blocker parity (2027-01-01): `lite.json` `allowedTitles` is
+`["the boys"]`, matching `lite-blocklist.json` (allowed titles win over
+blocked titles, so The Boys is not blocked in Lite, same as the main app).
+`lite-blocklist.json` v2 also carries the same `blockedQueries` list and an
+empty `posterTokens` list as the main `blocklist.json`, so Lite and main
+block the same titles and queries. When the main blocklist changes, apply
+the same change to the Lite blocklist and bump its version.

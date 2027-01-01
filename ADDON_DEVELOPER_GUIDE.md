@@ -1,6 +1,8 @@
 # unictoos Addon Developer Guide
 
-**Draft v1 — 2026-10-19.** This guide explains how to build a content addon for the unictoos app. If you can write basic JavaScript or serve a JSON file, you can build one.
+**Draft v1 — first written 2026-10-19, editorially refreshed 2027-01-01.** This guide explains how to build a content addon for the unictoos app. If you can write basic JavaScript or serve a JSON file, you can build one.
+
+Scope: this guide covers only the two addon types below (Stremio JSON and Vega modules). Website sources and CloudStream plugins are separate mechanisms and are not covered here — in particular, CloudStream plugins run as full code, not in the Vega sandbox described in section 5, so only install plugins from sources you trust.
 
 ## 1. What is an addon?
 
@@ -29,8 +31,8 @@ You can also install community Stremio addons directly — unictoos speaks the o
 
 Before building, install a working addon so you see the end result:
 
-1. Open unictoos → Settings → Add provider.
-2. Paste your own hosted `manifest.json` URL
+1. Open unictoos → Addons → **+**.
+2. Paste your own hosted `manifest.json` URL.
 3. Your addon should appear in Addons and serve its catalogs.
 
 ## 4. Option A: Stremio addon
@@ -283,14 +285,14 @@ Each episode's `link` is passed to `getStream` as `args.link`, exactly like a mo
 - Hard limits, enforced by the app: each module ≤ 2 MB of source; each `fetch` call times out after 30 s and its body is truncated at 6 MB; a single module call (load + run) is killed after 60 s.
 - Modules are cached on the device after install; bump your manifest `version` and re-install when you ship updates, or users can reinstall to refresh.
 
-### 5.5 Complete working example
+### 5.5 Putting it together
 
-Write your provider following the manifest shape above and host it over HTTPS.
+The snippets above are templates, not a complete tested provider. Write your provider following the manifest and module shapes above, host it over HTTPS, and test browsing, search, details, and playback on a real phone before sharing it.
 
 ## 6. Installing and sharing your addon
 
 1. Host your files on any static HTTPS host (GitHub Pages and `raw.githubusercontent.com` both work).
-2. In unictoos: Settings → Add provider → paste the manifest URL (or just the base URL).
+2. In unictoos: Addons → **+** → paste the manifest URL (or just the base URL).
 3. The app detects the type automatically, validates the manifest, and installs it.
 4. Share the URL with users — that's it. No app update needed on your side or theirs.
 
@@ -318,4 +320,4 @@ Write your provider following the manifest shape above and host it over HTTPS.
 
 ---
 
-*Questions or a broken addon? Contact unictoos.help@gmail.com. This guide will grow as the addon system does — the app, not this document, is the final authority on the format.*
+*Questions or a broken addon? Contact unictoos.help@gmail.com. Addon-store listings carry the date they were checked (the current listings were checked on 2026-10-19 and have not been re-verified since); a listing is not a guarantee that a third-party addon still works. This guide will grow as the addon system does — the app, not this document, is the final authority on the format.*

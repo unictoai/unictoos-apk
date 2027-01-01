@@ -1,10 +1,10 @@
 {
-  "version": 20,
+  "version": 21,
   "bundles": [
     {
       "id": "vega-providers",
-      "name": "unimo",
-      "description": "Vega movie and series providers",
+      "name": "Providers",
+      "description": "Movie and series providers",
       "enabled": true,
       "type": "vega",
       "manifestUrl": "https://raw.githubusercontent.com/Zenda-Cross/vega-providers/refs/heads/main/manifest.json",

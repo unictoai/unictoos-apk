@@ -147,3 +147,14 @@ tap downloads it, after verifying repo hash, internal name, plugin URL and
 file hash match exactly. Kids/guest never see the popup. Removing the
 offer or setting the provider `enabled: false` (with a version bump)
 withdraws it.
+
+### Bundle display name vs identity
+
+A bundle's identity is its `id` (plus `manifestUrl` and each provider's
+`value`); `name` and `description` are display text only. On 2027-01-01 the
+one bundle's display name was changed from `unimo` to `Providers`
+(`bundles.json` v20 → v21) with `id`, `manifestUrl`, and every provider's
+`enabled`/`locked`/`visible` state left exactly as they were — Castle TV
+stays enabled, locked, and visible. Renaming display text must never be
+used to change provider states; change states explicitly and bump
+`version` as above.

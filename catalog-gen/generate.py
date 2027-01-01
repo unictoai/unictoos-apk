@@ -231,9 +231,9 @@ def netflix_charts():
     log(f"netflix global: latest week {week}, {len(rows)} rows")
     for cat_group, ctype, cid, cname in (
         (("Films (English)", "Films (Non-English)"), "movie",
-         "netflix-top10-global-movies", "Netflix Top 10 — Global Movies"),
+         "netflix-top10-global-movies", f"Netflix Top 10 — Global Movies (week of {week})"),
         (("TV (English)", "TV (Non-English)"), "series",
-         "netflix-top10-global-series", "Netflix Top 10 — Global Series"),
+         "netflix-top10-global-series", f"Netflix Top 10 — Global Series (week of {week})"),
     ):
         sel = [r for r in rows if r["category"] in cat_group]
         sel.sort(key=lambda r: -float(r.get("weekly_views") or 0))
@@ -254,9 +254,9 @@ def netflix_charts():
     RUN["sources"]["netflix"]["country_used"] = iso
     for cat, ctype, cid, cname in (
         ("Films", "movie", "netflix-top10-pk-movies",
-         "Netflix Top 10 — Pakistan Movies"),
+         f"Netflix Top 10 — Pakistan Movies (week of {week_c})"),
         ("TV", "series", "netflix-top10-pk-series",
-         "Netflix Top 10 — Pakistan Series"),
+         f"Netflix Top 10 — Pakistan Series (week of {week_c})"),
     ):
         sel = [r for r in rows_c
                if r["country_iso2"] == iso and r["category"] == cat]
@@ -471,7 +471,8 @@ def emit(charts):
         "id": "ai.unictoos.catalog",
         "version": "1.0.0",
         "name": "unictoos Charts",
-        "description": "Trending and Top 10 charts for movies and series. "
+        "description": "Top 10 charts for movies and series, last "
+                       f"generated {datetime.now(timezone.utc).date().isoformat()}. "
                        "Catalog only — playback uses your own installed addons.",
         "logo": "https://unictoai.github.io/unictoos-apk/logo.jpeg",
         "resources": ["catalog", "meta"],

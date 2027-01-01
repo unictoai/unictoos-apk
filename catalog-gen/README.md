@@ -60,9 +60,18 @@ Every title passes the same public blocklist the app consumes
 (`config/blocklist.json`, normalized exact-title match) before it can
 enter any catalog or meta file. A blocked title never ships.
 
-## Refresh cadence
+## Refresh cadence — currently stale, no schedule recorded
 
 Intended: a scheduled job runs the generator (weekly after Netflix
 publishes its new week on Tuesdays; daily once the MovieOfTheNight key is
-in, for the per-service Pakistan charts). Scheduling is managed outside
-this repo.
+in, for the per-service Pakistan charts).
+
+Reality as of 2027-01-01: the last recorded run is 2026-10-23
+(`state/last-run.json`), covering the Netflix week of 2026-10-18, and no
+schedule for this generator is recorded in this repo. Until it is run
+again, `docs/catalog/` is an October 2026 snapshot, not a current chart —
+the manifest description and catalog names carry that week so users are
+not misled, and the generator now writes the week/generation date into
+every future run the same way. The title index it joins against,
+`config/catalog.json`, is likewise a snapshot generated 2026-10-21
+(38,706 titles; ratings/votes from that date).

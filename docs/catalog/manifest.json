@@ -2,7 +2,7 @@
  "id": "ai.unictoos.catalog",
  "version": "1.0.0",
  "name": "unictoos Charts",
- "description": "Trending and Top 10 charts for movies and series. Catalog only — playback uses your own installed addons.",
+ "description": "Netflix Top 10 charts for the week of 2026-10-18 (last generated 2026-10-23; not a current chart). Catalog only — playback uses your own installed addons.",
  "logo": "https://unictoai.github.io/unictoos-apk/logo.jpeg",
  "resources": [
   "catalog",
@@ -19,22 +19,22 @@
   {
    "id": "netflix-top10-global-movies",
    "type": "movie",
-   "name": "Netflix Top 10 — Global Movies"
+   "name": "Netflix Top 10 — Global Movies (week of 2026-10-18)"
   },
   {
    "id": "netflix-top10-global-series",
    "type": "series",
-   "name": "Netflix Top 10 — Global Series"
+   "name": "Netflix Top 10 — Global Series (week of 2026-10-18)"
   },
   {
    "id": "netflix-top10-pk-movies",
    "type": "movie",
-   "name": "Netflix Top 10 — Pakistan Movies"
+   "name": "Netflix Top 10 — Pakistan Movies (week of 2026-10-18)"
   },
   {
    "id": "netflix-top10-pk-series",
    "type": "series",
-   "name": "Netflix Top 10 — Pakistan Series"
+   "name": "Netflix Top 10 — Pakistan Series (week of 2026-10-18)"
   }
  ],
  "behaviorHints": {
