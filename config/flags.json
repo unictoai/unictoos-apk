@@ -14,7 +14,7 @@
           {
             "extensionHash": "e25a5e163bbb3e07410bb193020c12f24821a68ea3b81d887ec6b998fb9519ae",
             "enabled": true,
-            "locked": true,
+            "locked": false,
             "visible": true,
             "autoInstall": {
               "repoUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/repo.json",
@@ -35,5 +35,5 @@
     "tvmaze": true
   },
   "mascotChoice": 2,
-  "version": 17
+  "version": 18
 }

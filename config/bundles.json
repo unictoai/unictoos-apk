@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "bundles": [
     {
       "id": "vega-providers",
@@ -19,7 +19,7 @@
         {
           "value": "movieBoxWeb",
           "enabled": true,
-          "locked": false,
+          "locked": true,
           "defaultEnabled": false,
           "visible": true
         },
@@ -27,19 +27,19 @@
           "value": "4khdhub",
           "enabled": true,
           "visible": true,
-          "locked": false,
+          "locked": true,
           "order": 2
         },
         {
           "value": "youtube",
           "enabled": true,
           "visible": true,
-          "locked": false
+          "locked": true
         },
         {
           "value": "hdplay4u",
           "enabled": true,
-          "locked": false,
+          "locked": true,
           "visible": true
         }
       ],
