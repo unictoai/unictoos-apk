@@ -32,9 +32,9 @@
     "becauseRow": true,
     "detailedStats": true,
     "mascotLoading": true,
-    "smoothMode": true,
+    "smoothMode": false,
     "tvmaze": true
   },
   "mascotChoice": 2,
-  "version": 19
+  "version": 20
 }
